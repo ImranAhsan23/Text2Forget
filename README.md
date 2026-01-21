@@ -1,4 +1,4 @@
-# Text2Forget: From Random Forget-Sets to Natural-Language Requests for Graph Unlearning
+# From Random Forget-Sets to Realistic Natural-Language Deletion Requests
 
 This repository contains the code and synthetic corpus used in our paper:
 
